@@ -15,9 +15,9 @@ android {
 
     defaultConfig {
         minSdk = 21
-        targetSdk = 31
+        targetSdk = 37
 
-        applicationId = "com.vanced.manager"
+        applicationId = "com.vanced.manager.extended"
 
         versionCode = 3000
         versionName = "3.0.0 (Re@Composed)"
