@@ -7,6 +7,11 @@ fun getVancedYoutubePath(
     variant: String,
     context: Context
 ) = context.getExternalFilesDirPath("vanced_youtube") + "/$version/$variant"
+fun getVancedExtendedYoutubePath(
+    version: String,
+    variant: String,
+    context: Context
+) = context.getExternalFilesDirPath("vanced_extended_youtube") + "/$version/"
 
 fun getVancedYoutubeMusicPath(
     version: String,
