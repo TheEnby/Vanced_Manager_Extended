@@ -24,10 +24,12 @@ import kotlinx.coroutines.launch
 
 class InstallViewModel(
     private val vancedDownloader: VancedDownloader,
+    private val vancedExtendedDownloader: VancedExtendedDownloader,
     private val musicDownloader: MusicDownloader,
     private val microgDownloader: MicrogDownloader,
 
     private val vancedInstaller: VancedInstaller,
+    private val vancedInstaller: VancedExtendedInstaller,
     private val musicInstaller: MusicInstaller,
     private val microgInstaller: MicrogInstaller,
 ) : ViewModel() {
