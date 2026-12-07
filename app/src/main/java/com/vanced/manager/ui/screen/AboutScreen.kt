@@ -87,18 +87,21 @@ private val otherContributors = listOf(
         name = "HaliksaR",
         contribution = "Vanced Manager Refactoring, UI"
     ),
+    Person(
+        name = "TheEnby",
+        contribution = "Vanced Manager Extended"
 )
 
 private val sources = listOf(
     Source(
         nameId = R.string.about_sources_source_code,
         iconId = R.drawable.ic_github,
-        link = "https://github.com/YTVanced/VancedManager"
+        link = "https://github.com/TheEnby/Vanced_Manager_Extended"
     ),
     Source(
         nameId = R.string.about_sources_license,
         iconId = R.drawable.ic_round_assignment_24,
-        link = "https://raw.githubusercontent.com/YTVanced/VancedManager/dev/LICENSE"
+        link = "https://raw.githubusercontent.com/TheEnby/Vanced_Manager_Extended/compose/LICENSE"
     )
 )
 
