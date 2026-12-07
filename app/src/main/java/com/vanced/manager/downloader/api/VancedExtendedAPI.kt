@@ -6,15 +6,12 @@ import retrofit2.http.GET
 import retrofit2.http.Path
 import retrofit2.http.Streaming
 
-interface VancedAPI {
+interface VancedExtendedAPI {
 
-    @GET("apks/v{version}/{variant}/{type}/{apkName}")
+    @GET("apks/{version}")
     @Streaming
     fun getFiles(
         @Path("version") version: String,
-        @Path("variant") variant: String,
-        @Path("type") type: String,
-        @Path("apkName") apkName: String,
     ): Call<ResponseBody>
 
 }
