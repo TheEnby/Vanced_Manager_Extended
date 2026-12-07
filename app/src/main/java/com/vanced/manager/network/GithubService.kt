@@ -3,11 +3,14 @@ package com.vanced.manager.network
 import com.vanced.manager.network.dto.GithubReleaseDto
 import retrofit2.http.GET
 
-private const val REPOS_VANCED = "repos/YTVanced"
+private const val REPOS_VANCED = "repos/TheEnby"
 
 interface GithubService {
 
     @GET("$REPOS_VANCED/Vanced/releases/latest")
+    suspend fun getVancedYoutubeRelease(): GithubReleaseDto
+    
+    @GET("$REPOS_VANCED/VancedExtended/releases/latest")
     suspend fun getVancedYoutubeRelease(): GithubReleaseDto
 
     @GET("$REPOS_VANCED/VancedMusic/releases/latest")
