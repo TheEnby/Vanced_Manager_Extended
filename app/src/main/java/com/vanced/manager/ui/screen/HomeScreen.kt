@@ -266,10 +266,6 @@ data class Link(
 
 
 val sponsors = listOf(
-    Link(
-        title = "Brave",
-        link = URL_SPONSOR_BRAVE,
-        icon = R.drawable.ic_brave
     ),
     Link(
         title = "Adguard",
@@ -279,10 +275,6 @@ val sponsors = listOf(
 )
 
 val socialMedia = listOf(
-    Link(
-        title = "Instagram",
-        link = URL_MEDIA_INSTAGRAM,
-        icon = R.drawable.ic_instagram
     ),
     Link(
         title = "YouTube",
@@ -298,21 +290,6 @@ val socialMedia = listOf(
         title = "Website",
         link = URL_MEDIA_WEBSITE,
         icon = R.drawable.ic_website
-    ),
-    Link(
-        title = "Telegram",
-        link = URL_MEDIA_TELEGRAM,
-        icon = R.drawable.ic_telegram
-    ),
-    Link(
-        title = "Twitter",
-        link = URL_MEDIA_TWITTER,
-        icon = R.drawable.ic_twitter
-    ),
-    Link(
-        title = "Discord",
-        link = URL_MEDIA_DISCORD,
-        icon = R.drawable.ic_discord
     ),
     Link(
         title = "Reddit",
