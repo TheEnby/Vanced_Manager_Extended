@@ -56,6 +56,7 @@ class MainViewModel(
                             appState = ManagerState.Success(
                                 apps = listOf(
                                     async { appRepository.getVancedYoutubeNonroot() },
+                                    async { appRepository.getVancedYoutubeExtendedNonroot() },
                                     async { appRepository.getVancedYoutubeMusicNonroot() },
                                     async { appRepository.getVancedMicrog() }
                                 ).awaitAll()
