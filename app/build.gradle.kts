@@ -11,7 +11,7 @@ plugins {
 val composeVersion = "1.1.1"
 
 android {
-    compileSdk = 31
+    compileSdk = 37
 
     defaultConfig {
         minSdk = 21
