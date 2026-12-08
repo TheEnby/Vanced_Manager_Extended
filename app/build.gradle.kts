@@ -11,11 +11,11 @@ plugins {
 val composeVersion = "1.1.1"
 
 android {
-    compileSdk = 37
+    compileSdk = 36
 
     defaultConfig {
         minSdk = 21
-        targetSdk = 37
+        targetSdk = 36
 
         applicationId = "com.vanced.manager.extended"
 
